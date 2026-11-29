@@ -1,6 +1,6 @@
 ---
 type: connection-health
-updated: 2026-11-29T05:37:02Z
+updated: 2026-11-29T13:37:47Z
 tags: [connection-weaver, knowledge-graph, dashboard]
 ---
 
@@ -9,9 +9,9 @@ tags: [connection-weaver, knowledge-graph, dashboard]
 ## Run Summary
 | Metric | Last Run | Total |
 |--------|----------|-------|
-| Notes examined | 5 | 2390 |
+| Notes examined | 5 | 2395 |
 | Connections created | 0 | 373 |
-| Review queue | 770 | 770 |
+| Review queue | 773 | 773 |
 | Avg score | 3.0 | — |
 
 ## Graph Density Signals
@@ -28,7 +28,7 @@ tags: [connection-weaver, knowledge-graph, dashboard]
 - `reports/campaigns/2026-09-aegis-rebuild` — 9 notes, avg degree 0.0
 - `code/forge-loop` — 44 notes, avg degree 0.0
 
-## Recent Discoveries (last run: 2026-11-29T05:37:02Z)
+## Recent Discoveries (last run: 2026-11-29T13:37:47Z)
 - (no connections created this run)
 
 ## Reflection Notes
