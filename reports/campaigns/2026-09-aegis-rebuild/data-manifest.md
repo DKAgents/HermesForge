@@ -3,8 +3,8 @@ snapshot_last_ok: 2026-11-28 20:00:30 UTC-07:00
 snapshot_last_rows: 39303
 fear_greed_last_ok: 2026-11-28
 fear_greed_last_value: 10 (Extreme Fear)
-restore_drill_last_ok: 2026-11-22 01:00:30 UTC-07:00
-restore_drill_last_rows: 9264
+restore_drill_last_ok: 2026-11-29 01:00:30 UTC-07:00
+restore_drill_last_rows: 9278
 offbox_last_ok: 2026-11-28 20:00:30 UTC-07:00
 weaver_tier_test_last_ok: 2026-09-07 22:45 UTC
 weaver_tier_test_t2_connections: 4
