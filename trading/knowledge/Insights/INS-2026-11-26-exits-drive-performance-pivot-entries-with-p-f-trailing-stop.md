@@ -31,3 +31,6 @@ After executing a pivot point buy signal per EN071, do not keep the initial stop
 ## Connection Type
 
 **reveals_sequence** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-10-27-exits-matter-more-stop-placement-rules-edge|Exits matter more: stop placement rules edge]]

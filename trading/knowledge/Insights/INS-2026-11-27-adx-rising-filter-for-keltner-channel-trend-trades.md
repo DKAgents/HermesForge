@@ -31,3 +31,6 @@ Only take Keltner channel pullback entries when ADX is rising, and prioritize tr
 ## Connection Type
 
 **creates_filter** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-10-24-adx-filter-for-keltner-channel-pullback-entries|ADX filter for Keltner channel pullback entries]]

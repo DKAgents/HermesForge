@@ -31,3 +31,6 @@ When a flag/pennant resolves but volume is light, place a tighter stop below the
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-11-29-volume-confirmed-flag-breakout-requires-stop-tightening|Volume-Confirmed Flag Breakout Requires Stop Tightening]]

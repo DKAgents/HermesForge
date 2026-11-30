@@ -33,4 +33,5 @@ Use EN071's protective stop placement for initial entries, then apply RG023's tr
 **confirms_risk_rule** — Actionability score: 4/5
 
 ## Related Notes
+- [[INS-2026-11-28-exits-matter-stop-placement-techniques-across-indicators-and|Exits Matter: Stop Placement Techniques Across Indicators and Rules]]
 - [[INS-2026-09-16-volume-confirmed-breakout-stop-placement-rule|Volume-Confirmed Breakout Stop Placement Rule]]
