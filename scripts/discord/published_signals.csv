@@ -93,3 +93,5 @@ STR-D-sr-role-reversal_REG_2026-11-27,STR-D-sr-role-reversal,REG,2026-11-27,2026
 STR-B-macd-histogram-divergence_ENA_2026-11-25,STR-B-macd-histogram-divergence,ENA,2026-11-25,2026-11-27T06:52:30.263214,crypto
 STR-B-macd-histogram-divergence_CRV_2026-11-25,STR-B-macd-histogram-divergence,CRV,2026-11-25,2026-11-27T06:52:30.263346,crypto
 STR-B-macd-histogram-divergence_DOT_2026-11-25,STR-B-macd-histogram-divergence,DOT,2026-11-25,2026-11-27T06:52:30.263443,crypto
+STR-I-adaptive-trend_ZS_2026-11-27,STR-I-adaptive-trend,ZS,2026-11-27,2026-11-30T06:53:34.343323,stocks
+STR-D-sr-role-reversal_UDR_2026-11-27,STR-D-sr-role-reversal,UDR,2026-11-27,2026-11-30T06:53:34.343453,stocks
