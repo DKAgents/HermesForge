@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T12:30:27.033008+00:00",
+  "updated": "2026-12-04T12:30:26.935866+00:00",
   "markets": [
     {
       "label": "Federal Reserve rate cut",
@@ -48,14 +48,14 @@
         },
         {
           "name": "UK Recession in 2026?",
-          "yes_pct": 4.0,
-          "no_pct": 96.0,
-          "volume": 16000.0
+          "yes_pct": 0.6,
+          "no_pct": 99.4,
+          "volume": 16200.0
         },
         {
           "name": "US recession by end of 2026?",
-          "yes_pct": 2.6,
-          "no_pct": 97.4,
+          "yes_pct": 1.8,
+          "no_pct": 98.2,
           "volume": 2600000.0
         }
       ],
@@ -65,34 +65,34 @@
       "label": "CPI inflation",
       "markets": [
         {
-          "name": "Japan Core CPI YoY in 2026",
-          "yes_pct": 0.1,
-          "no_pct": 99.9,
-          "volume": 6700.0
+          "name": "U.K. Annual Inflation 2026",
+          "yes_pct": 0.7,
+          "no_pct": 99.4,
+          "volume": 26500.0
+        },
+        {
+          "name": "China Annual Inflation 2026",
+          "yes_pct": 84.5,
+          "no_pct": 15.5,
+          "volume": 43500.0
+        },
+        {
+          "name": "South Africa Annual Inflation 2026",
+          "yes_pct": 0.2,
+          "no_pct": 99.8,
+          "volume": 5700.0
         },
         {
           "name": "November Inflation US - Annual",
-          "yes_pct": 44.0,
-          "no_pct": 56.0,
-          "volume": 15800.0
+          "yes_pct": 43.5,
+          "no_pct": 56.5,
+          "volume": 17600.0
         },
         {
-          "name": "South Korea Annual Inflation 2026",
-          "yes_pct": 33.6,
-          "no_pct": 66.5,
-          "volume": 21200.0
-        },
-        {
-          "name": "November Inflation China - Annual",
-          "yes_pct": 0.1,
-          "no_pct": 99.9,
-          "volume": 2200.0
-        },
-        {
-          "name": "November Inflation China - Monthly",
-          "yes_pct": 1.3,
-          "no_pct": 98.7,
-          "volume": 1800.0
+          "name": "November Inflation US - Monthly",
+          "yes_pct": 4.5,
+          "no_pct": 95.5,
+          "volume": 6100.0
         }
       ],
       "count": 5
@@ -102,33 +102,33 @@
       "markets": [
         {
           "name": "What will S&P 500 (SPX) hit by end of December?",
-          "yes_pct": 4.9,
-          "no_pct": 95.2,
-          "volume": 20900.0
-        },
-        {
-          "name": "Which companies added to S&P 500 in Q4 2026?",
-          "yes_pct": 0.4,
-          "no_pct": 99.7,
-          "volume": 3500.0
-        },
-        {
-          "name": "What will S&P 500 (SPX) close at end of 2026?",
-          "yes_pct": 42.0,
-          "no_pct": 58.0,
-          "volume": 4100.0
+          "yes_pct": 4.5,
+          "no_pct": 95.5,
+          "volume": 21000.0
         },
         {
           "name": "Bitcoin vs. Gold vs. S&P 500 in 2026",
-          "yes_pct": 96.0,
-          "no_pct": 4.0,
-          "volume": 235900.0
+          "yes_pct": 97.5,
+          "no_pct": 2.5,
+          "volume": 236400.0
         },
         {
-          "name": "S&P 500 bear market by...?",
-          "yes_pct": 50.5,
-          "no_pct": 49.5,
-          "volume": 179.0
+          "name": "What will S&P 500 (SPX) close at end of 2026?",
+          "yes_pct": 39.5,
+          "no_pct": 60.5,
+          "volume": 4100.0
+        },
+        {
+          "name": "Which companies added to S&P 500 in Q4 2026?",
+          "yes_pct": 8.1,
+          "no_pct": 92.0,
+          "volume": 3900.0
+        },
+        {
+          "name": "SpaceX IPO: Officially added to S&P 500 by...?",
+          "yes_pct": 51.5,
+          "no_pct": 48.5,
+          "volume": 0.0
         }
       ],
       "count": 5
@@ -137,10 +137,10 @@
       "label": "Bitcoin price",
       "markets": [
         {
-          "name": "Bitcoin price on December 3?",
-          "yes_pct": 1.1,
-          "no_pct": 98.9,
-          "volume": 26300.0
+          "name": "Bitcoin price on December 4?",
+          "yes_pct": 5.4,
+          "no_pct": 94.6,
+          "volume": 31800.0
         },
         {
           "name": "Bitcoin Price - July 15, 5PM ET",
@@ -149,22 +149,22 @@
           "volume": 99000.0
         },
         {
-          "name": "Bitcoin price on December 4?",
-          "yes_pct": 7.5,
-          "no_pct": 92.5,
-          "volume": 13000.0
-        },
-        {
           "name": "Bitcoin price on February 23?",
           "yes_pct": 100.0,
           "no_pct": 0.0,
           "volume": 146000.0
         },
         {
-          "name": "Bitcoin price on December 2?",
+          "name": "Bitcoin price on December 3?",
           "yes_pct": 0.0,
           "no_pct": 100.0,
-          "volume": 29400.0
+          "volume": 29300.0
+        },
+        {
+          "name": "Bitcoin price on December 5?",
+          "yes_pct": 9.0,
+          "no_pct": 91.0,
+          "volume": 4600.0
         }
       ],
       "count": 5
@@ -209,34 +209,34 @@
       "label": "Treasury yield",
       "markets": [
         {
-          "name": "How high will 30-year Treasury yield go before 2027?",
-          "yes_pct": 100.0,
-          "no_pct": 0.0,
-          "volume": 12600.0
-        },
-        {
-          "name": "How high will 5-year Treasury yield go before 2027?",
-          "yes_pct": 100.0,
-          "no_pct": 0.0,
-          "volume": 2700.0
-        },
-        {
-          "name": "How high will 10-year Treasury yield go before 2027?",
-          "yes_pct": 100.0,
-          "no_pct": 0.0,
-          "volume": 165800.0
-        },
-        {
           "name": "How high will 2-year Treasury yield go before 2027?",
           "yes_pct": 2.2,
           "no_pct": 97.8,
           "volume": 6600.0
         },
         {
-          "name": "How low will 10-year Treasury yield get before 2027?",
-          "yes_pct": 1.4,
-          "no_pct": 98.7,
-          "volume": 41800.0
+          "name": "How low will 5-year Treasury yield get before 2027?",
+          "yes_pct": 8.5,
+          "no_pct": 91.5,
+          "volume": 37100.0
+        },
+        {
+          "name": "How low will 30-year Treasury yield get before 2027?",
+          "yes_pct": 8.5,
+          "no_pct": 91.5,
+          "volume": 36200.0
+        },
+        {
+          "name": "How high will 30-year Treasury yield go before 2027?",
+          "yes_pct": 100.0,
+          "no_pct": 0.0,
+          "volume": 12600.0
+        },
+        {
+          "name": "How high will 10-year Treasury yield go before 2027?",
+          "yes_pct": 100.0,
+          "no_pct": 0.0,
+          "volume": 165800.0
         }
       ],
       "count": 5
