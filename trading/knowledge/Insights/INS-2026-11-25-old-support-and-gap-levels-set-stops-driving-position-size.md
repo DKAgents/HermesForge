@@ -30,3 +30,6 @@ Before taking a short in a downtrend, place the stop above the old support/resis
 ## Connection Type
 
 **confirms_risk_rule** — Actionability score: 4/5
+
+## Related Notes
+- [[C334-resistance-level|Resistance Level]]

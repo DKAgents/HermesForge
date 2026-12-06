@@ -31,3 +31,6 @@ Before trading a gap, check volume: if volume is not significantly above average
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[R003-volume-confirms-the-trend|Volume Confirms the Trend]]

@@ -31,3 +31,6 @@ Take Keltner Channel breakout or band-touch signals only when ADX is rising; whe
 ## Connection Type
 
 **creates_filter** — Actionability score: 4/5
+
+## Related Notes
+- [[C050-secondary-trend-retracement-range|Secondary Trend Retracement Range]]

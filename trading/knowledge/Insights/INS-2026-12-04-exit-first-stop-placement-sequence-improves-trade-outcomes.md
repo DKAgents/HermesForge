@@ -31,3 +31,6 @@ Before entering on a pivot-point buy signal, place the protective sell stop belo
 ## Connection Type
 
 **reveals_sequence** — Actionability score: 4/5
+
+## Related Notes
+- [[EN071-pivot-point-buy-signal-rules|Pivot Point Buy Signal Rules]]

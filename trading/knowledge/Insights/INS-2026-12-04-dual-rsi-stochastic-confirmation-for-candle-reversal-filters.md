@@ -31,3 +31,6 @@ Before acting on a bullish or bearish reversal candlestick pattern, require both
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[N084-bearish-reversal-candle-pattern-library|Bearish Reversal Candle Pattern Library]]

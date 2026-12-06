@@ -31,3 +31,6 @@ After a pivot-point buy stop is elected, immediately place the specified protect
 ## Connection Type
 
 **reveals_sequence** — Actionability score: 4/5
+
+## Related Notes
+- [[RG020-protective-sell-stops-on-point-and-figure-charts|Protective Sell Stops on Point and Figure Charts]]

@@ -30,3 +30,8 @@ In a downtrend, identify prior support levels that have been broken and check if
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-11-05-gap-and-prior-support-levels-determine-stop-distance-and-siz|Gap and Prior Support Levels Determine Stop Distance and Size]]
+- [[C336-support-level|Support Level]]
+- [[C334-resistance-level|Resistance Level]]

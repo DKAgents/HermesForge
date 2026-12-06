@@ -31,3 +31,6 @@ In an uptrend (or downtrend), only initiate long (short) positions when the pull
 ## Connection Type
 
 **confirms_risk_rule** — Actionability score: 4/5
+
+## Related Notes
+- [[C050-secondary-trend-retracement-range|Secondary Trend Retracement Range]]

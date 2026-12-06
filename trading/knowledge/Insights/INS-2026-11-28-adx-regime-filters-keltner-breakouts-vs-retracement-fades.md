@@ -31,3 +31,6 @@ Before entering, check ADX direction: if ADX is rising, take Keltner channel bre
 ## Connection Type
 
 **resolves_conflict** — Actionability score: 4/5
+
+## Related Notes
+- [[C050-secondary-trend-retracement-range|Secondary Trend Retracement Range]]

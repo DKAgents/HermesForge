@@ -31,3 +31,6 @@ When a gap appears, check volume immediately: if volume is not heavy, treat the 
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-09-22-volume-confirms-gap-breakout-validity|Volume confirms gap breakout validity]]

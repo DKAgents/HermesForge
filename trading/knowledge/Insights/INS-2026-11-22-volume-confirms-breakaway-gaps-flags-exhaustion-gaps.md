@@ -31,3 +31,6 @@ When a gap appears at a potential breakout, check volume before acting: chase vo
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[N150-price-gaps-types|Price Gaps Types]]

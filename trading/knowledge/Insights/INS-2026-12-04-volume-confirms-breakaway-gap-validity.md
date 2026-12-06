@@ -31,3 +31,6 @@ When a gap appears, check for a volume surge before treating it as a breakaway g
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[N150-price-gaps-types|Price Gaps Types]]

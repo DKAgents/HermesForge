@@ -31,3 +31,8 @@ Before acting on a bearish or bullish reversal candle pattern, require RSI above
 ## Connection Type
 
 **creates_filter** — Actionability score: 4/5
+
+## Related Notes
+- [[N165-relative-strength-index-rsi-overboughtoversold-levels|Relative Strength Index (RSI) Overbought/Oversold Levels]]
+- [[C149-rsi-vs-stochastics-volatility-comparison|RSI vs. Stochastics Volatility Comparison]]
+- [[N083-bullish-reversal-candle-pattern-library|Bullish Reversal Candle Pattern Library]]

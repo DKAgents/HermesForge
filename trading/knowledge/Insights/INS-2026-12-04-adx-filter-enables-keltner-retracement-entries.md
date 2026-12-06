@@ -31,3 +31,6 @@ Only trade Keltner Channel signals when ADX is rising, and in an uptrend treat t
 ## Connection Type
 
 **creates_filter** — Actionability score: 4/5
+
+## Related Notes
+- [[C050-secondary-trend-retracement-range|Secondary Trend Retracement Range]]

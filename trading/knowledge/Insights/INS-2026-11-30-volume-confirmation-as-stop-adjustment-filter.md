@@ -31,3 +31,7 @@ When price moves in trend direction but volume does not confirm (e.g., new highs
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-09-07-heavy-volume-confirms-breakaway-gaps-and-island-reversals|Heavy Volume Confirms Breakaway Gaps and Island Reversals]]
+- [[INS-2026-09-08-volume-surge-validates-flag-pennant-midpoint-breakout|Volume Surge Validates Flag/Pennant Midpoint Breakout]]

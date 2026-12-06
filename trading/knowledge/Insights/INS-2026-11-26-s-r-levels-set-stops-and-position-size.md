@@ -30,3 +30,6 @@ When entering at a gap or prior support level, place the protective stop just be
 ## Connection Type
 
 **confirms_risk_rule** — Actionability score: 5/5
+
+## Related Notes
+- [[C336-support-level|Support Level]]

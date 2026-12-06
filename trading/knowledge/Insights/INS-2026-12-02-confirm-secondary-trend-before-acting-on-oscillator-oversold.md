@@ -31,3 +31,6 @@ Before entering on an oversold oscillator signal in an uptrend, verify that the 
 ## Connection Type
 
 **adds_condition** — Actionability score: 3/5
+
+## Related Notes
+- [[EN041-oscillator-entry-strategy-in-trending-markets|Oscillator Entry Strategy in Trending Markets]]

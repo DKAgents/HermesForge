@@ -30,3 +30,6 @@ In a downtrend following a downside gap below prior support, sell rallies into t
 ## Connection Type
 
 **confirms_risk_rule** — Actionability score: 4/5
+
+## Related Notes
+- [[C334-resistance-level|Resistance Level]]

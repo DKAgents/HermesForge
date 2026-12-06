@@ -30,3 +30,6 @@ In a downtrend, identify short entries at the confluence of former support (now 
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[C334-resistance-level|Resistance Level]]

@@ -30,3 +30,6 @@ When entering at a prior support-turned-resistance level or a gap in the directi
 ## Connection Type
 
 **confirms_risk_rule** — Actionability score: 4/5
+
+## Related Notes
+- [[C334-resistance-level|Resistance Level]]

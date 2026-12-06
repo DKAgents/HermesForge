@@ -31,3 +31,6 @@ Before acting on a reversal candle pattern, require both RSI (above 70 or below 
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[C149-rsi-vs-stochastics-volatility-comparison|RSI vs. Stochastics Volatility Comparison]]

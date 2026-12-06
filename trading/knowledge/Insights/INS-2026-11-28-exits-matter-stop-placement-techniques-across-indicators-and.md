@@ -33,4 +33,5 @@ A trader should always predefine stop levels (e.g., below the latest o column in
 **confirms_risk_rule** — Actionability score: 4/5
 
 ## Related Notes
+- [[C245-stop-order|Stop Order]]
 - [[INS-2026-10-27-exits-matter-more-stop-placement-rules-edge|Exits matter more: stop placement rules edge]]

@@ -31,3 +31,6 @@ Only act on Keltner Channel trend/breakout signals while ADX is rising; avoid th
 ## Connection Type
 
 **creates_filter** — Actionability score: 4/5
+
+## Related Notes
+- [[C050-secondary-trend-retracement-range|Secondary Trend Retracement Range]]

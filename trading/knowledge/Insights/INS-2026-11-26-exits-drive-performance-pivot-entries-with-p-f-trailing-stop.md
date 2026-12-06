@@ -33,4 +33,6 @@ After executing a pivot point buy signal per EN071, do not keep the initial stop
 **reveals_sequence** — Actionability score: 4/5
 
 ## Related Notes
+- [[EN071-pivot-point-buy-signal-rules|Pivot Point Buy Signal Rules]]
+- [[R231-pivot-point-signal-strength-by-time-of-day|Pivot Point Signal Strength by Time of Day]]
 - [[INS-2026-10-27-exits-matter-more-stop-placement-rules-edge|Exits matter more: stop placement rules edge]]

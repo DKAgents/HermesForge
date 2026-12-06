@@ -30,3 +30,6 @@ In a downtrend, if a price gap breaks through a prior support level, wait for a 
 ## Connection Type
 
 **adds_condition** — Actionability score: 5/5
+
+## Related Notes
+- [[C336-support-level|Support Level]]

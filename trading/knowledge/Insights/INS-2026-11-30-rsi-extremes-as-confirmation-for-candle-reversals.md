@@ -31,3 +31,6 @@ Only act on bearish reversal candle patterns when RSI is above 70 (or bullish wh
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[N084-bearish-reversal-candle-pattern-library|Bearish Reversal Candle Pattern Library]]

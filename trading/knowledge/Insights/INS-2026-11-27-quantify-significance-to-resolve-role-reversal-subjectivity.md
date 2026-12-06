@@ -31,3 +31,6 @@ Adopt a predefined penetration criterion (e.g., 1.5% close beyond a support/resi
 ## Connection Type
 
 **creates_filter** — Actionability score: 4/5
+
+## Related Notes
+- [[C334-resistance-level|Resistance Level]]
