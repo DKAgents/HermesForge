@@ -31,3 +31,6 @@ After a pivot-point buy entry, trail the protective sell stop upward to just bel
 ## Connection Type
 
 **reveals_sequence** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-10-27-exits-matter-more-stop-placement-rules-edge|Exits matter more: stop placement rules edge]]

@@ -31,3 +31,6 @@ When trading flag/pennant patterns, only enter on a breakout accompanied by a cl
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-09-08-volume-surge-validates-flag-pennant-midpoint-breakout|Volume Surge Validates Flag/Pennant Midpoint Breakout]]
