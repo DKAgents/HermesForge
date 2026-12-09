@@ -103,3 +103,6 @@ STR-I-adaptive-trend_BIIB_2026-12-03,STR-I-adaptive-trend,BIIB,2026-12-03,2026-1
 STR-I-adaptive-trend_FFIV_2026-12-03,STR-I-adaptive-trend,FFIV,2026-12-03,2026-12-04T06:53:30.169832,stocks
 STR-I-adaptive-trend_FTNT_2026-12-03,STR-I-adaptive-trend,FTNT,2026-12-03,2026-12-04T06:53:30.169893,stocks
 STR-I-adaptive-trend_IBM_2026-12-03,STR-I-adaptive-trend,IBM,2026-12-03,2026-12-04T06:53:30.169997,stocks
+STR-I-adaptive-trend_CHTR_2026-12-07,STR-I-adaptive-trend,CHTR,2026-12-07,2026-12-09T06:50:27.552204,stocks
+STR-I-adaptive-trend_CSCO_2026-12-07,STR-I-adaptive-trend,CSCO,2026-12-07,2026-12-09T06:50:27.552327,stocks
+STR-B-macd-histogram-divergence_PEG_2026-12-07,STR-B-macd-histogram-divergence,PEG,2026-12-07,2026-12-09T06:50:27.552389,stocks
