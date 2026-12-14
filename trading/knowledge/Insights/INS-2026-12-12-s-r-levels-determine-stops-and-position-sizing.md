@@ -30,3 +30,6 @@ For any trade set up at a prior support/resistance level or gap, place the stop 
 ## Connection Type
 
 **confirms_risk_rule** — Actionability score: 5/5
+
+## Related Notes
+- [[C334-resistance-level|Resistance Level]]

@@ -31,3 +31,7 @@ In uptrends, place long entries on pullbacks that retrace 40–60% of the prior 
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[N085-fibonacci-percentage-retracements-38-50-62|Fibonacci Percentage Retracements: 38%, 50%, 62%]]
+- [[C050-secondary-trend-retracement-range|Secondary Trend Retracement Range]]

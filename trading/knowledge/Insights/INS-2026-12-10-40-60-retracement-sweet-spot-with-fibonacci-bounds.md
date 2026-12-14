@@ -31,3 +31,7 @@ In an established trend, wait for a pullback or bounce to reach the 40–60% ret
 ## Connection Type
 
 **creates_filter** — Actionability score: 4/5
+
+## Related Notes
+- [[N085-fibonacci-percentage-retracements-38-50-62|Fibonacci Percentage Retracements: 38%, 50%, 62%]]
+- [[C050-secondary-trend-retracement-range|Secondary Trend Retracement Range]]

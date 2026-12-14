@@ -31,3 +31,6 @@ Traders should wait for pullbacks in an uptrend to retrace 40-60% of the prior a
 ## Connection Type
 
 **adds_condition** — Actionability score: 5/5
+
+## Related Notes
+- [[C050-secondary-trend-retracement-range|Secondary Trend Retracement Range]]

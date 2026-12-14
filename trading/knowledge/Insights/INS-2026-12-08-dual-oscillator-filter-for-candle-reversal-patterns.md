@@ -31,3 +31,6 @@ Before acting on a bullish reversal candle pattern, require both RSI below 30 an
 ## Connection Type
 
 **creates_filter** — Actionability score: 4/5
+
+## Related Notes
+- [[N083-bullish-reversal-candle-pattern-library|Bullish Reversal Candle Pattern Library]]

@@ -31,3 +31,7 @@ When a gap occurs at a support/resistance level, check for volume confirmation. 
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[C334-resistance-level|Resistance Level]]
+- [[N150-price-gaps-types|Price Gaps Types]]

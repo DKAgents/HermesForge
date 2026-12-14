@@ -31,3 +31,6 @@ Traders should use rising ADX (trending regime) to validate Keltner channel brea
 ## Connection Type
 
 **creates_filter** — Actionability score: 4/5
+
+## Related Notes
+- [[C050-secondary-trend-retracement-range|Secondary Trend Retracement Range]]

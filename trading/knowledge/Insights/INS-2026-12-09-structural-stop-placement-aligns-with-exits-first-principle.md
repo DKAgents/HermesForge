@@ -31,3 +31,6 @@ Traders should replace arbitrary percentage-based stops with structural stops (e
 ## Connection Type
 
 **confirms_risk_rule** — Actionability score: 4/5
+
+## Related Notes
+- [[C245-stop-order|Stop Order]]

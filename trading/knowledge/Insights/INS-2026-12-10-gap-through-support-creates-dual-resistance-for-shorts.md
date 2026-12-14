@@ -30,3 +30,6 @@ After a gap down through a known support level, wait for a bounce to the gap/old
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[C336-support-level|Support Level]]

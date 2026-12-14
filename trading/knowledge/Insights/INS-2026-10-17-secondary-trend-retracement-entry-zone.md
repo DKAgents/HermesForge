@@ -30,3 +30,6 @@ In an uptrend, wait for a pullback to reach between 40% and 60% of the prior adv
 ## Connection Type
 
 **creates_filter** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-08-23-use-breadth-oscillator-to-filter-secondary-trend-retracement|Use Breadth Oscillator to Filter Secondary Trend Retracements]]

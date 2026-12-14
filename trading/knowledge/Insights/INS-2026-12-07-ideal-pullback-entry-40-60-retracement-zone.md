@@ -31,3 +31,6 @@ In an uptrend, wait for a pullback to 40-60% of the prior advance (ideally near 
 ## Connection Type
 
 **confirms_risk_rule** — Actionability score: 4/5
+
+## Related Notes
+- [[C050-secondary-trend-retracement-range|Secondary Trend Retracement Range]]

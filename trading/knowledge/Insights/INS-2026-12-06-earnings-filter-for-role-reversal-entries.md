@@ -31,3 +31,6 @@ Before taking any role-reversal entry based on a broken support/resistance level
 ## Connection Type
 
 **creates_filter** — Actionability score: 5/5
+
+## Related Notes
+- [[C334-resistance-level|Resistance Level]]

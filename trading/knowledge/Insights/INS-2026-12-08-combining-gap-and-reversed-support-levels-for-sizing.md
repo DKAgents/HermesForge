@@ -30,3 +30,6 @@ In a downtrend, identify zones where a price gap's lower edge aligns with former
 ## Connection Type
 
 **creates_filter** — Actionability score: 4/5
+
+## Related Notes
+- [[C336-support-level|Support Level]]

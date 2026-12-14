@@ -31,3 +31,6 @@ Use ADX to switch modes: with ADX above threshold, trade Keltner breakouts align
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-08-23-use-breadth-oscillator-to-filter-secondary-trend-retracement|Use Breadth Oscillator to Filter Secondary Trend Retracements]]

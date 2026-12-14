@@ -20,7 +20,7 @@ source: Murphy - Technical Analysis of the Financial Markets
 Volume provides confirmation in price patterns; expanding volume on breakouts validates the pattern while low volume breakouts are suspect. The degree of penetration and volume behavior together determine the significance of a pattern breakout.
 
 ## Related Notes
-_None identified_
+- [[INS-2026-12-12-low-volume-breakouts-tighten-stops-for-false-signals|Low-Volume Breakouts: Tighten Stops for False Signals]]
 
 ---
 _Source: Technical Analysis of the Financial Markets — Unknown_

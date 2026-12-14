@@ -30,3 +30,6 @@ In downtrends, short rallies into a prior support level that also coincides with
 ## Connection Type
 
 **confirms_risk_rule** — Actionability score: 4/5
+
+## Related Notes
+- [[C336-support-level|Support Level]]

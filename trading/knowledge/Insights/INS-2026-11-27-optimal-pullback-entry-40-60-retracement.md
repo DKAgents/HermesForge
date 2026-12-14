@@ -31,3 +31,6 @@ In an uptrend, wait for pullbacks to retrace 40-60% of the prior advance (ideall
 ## Connection Type
 
 **confirms_risk_rule** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-08-23-use-breadth-oscillator-to-filter-secondary-trend-retracement|Use Breadth Oscillator to Filter Secondary Trend Retracements]]

@@ -33,6 +33,7 @@ When price pulls back into the 33%-67% retracement zone of the prior swing, chec
 **adds_condition** — Actionability score: 4/5
 
 ## Related Notes
+- [[INS-2026-08-23-use-breadth-oscillator-to-filter-secondary-trend-retracement|Use Breadth Oscillator to Filter Secondary Trend Retracements]]
 - [[INS-2026-10-07-secondary-trend-retracement-zone-entry-filter|Secondary trend retracement zone entry filter]]
 - [[INS-2026-09-07-adx-filters-keltner-channel-breakouts-by-trend-validity|ADX filters Keltner Channel breakouts by trend validity]]
 - [[C050-secondary-trend-retracement-range|Secondary Trend Retracement Range]]

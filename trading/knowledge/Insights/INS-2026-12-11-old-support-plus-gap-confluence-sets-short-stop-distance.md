@@ -30,3 +30,6 @@ In a downtrend, short rallies only when price reaches a former support level tha
 ## Connection Type
 
 **creates_filter** — Actionability score: 4/5
+
+## Related Notes
+- [[C336-support-level|Support Level]]

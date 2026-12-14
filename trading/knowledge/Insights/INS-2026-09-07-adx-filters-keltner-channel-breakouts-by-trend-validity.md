@@ -33,5 +33,6 @@ Before taking a Keltner Channel breakout trade, check ADX direction — if ADX i
 **adds_condition** — Actionability score: 3/5
 
 ## Related Notes
+- [[INS-2026-08-23-use-breadth-oscillator-to-filter-secondary-trend-retracement|Use Breadth Oscillator to Filter Secondary Trend Retracements]]
 - [[INS-2026-10-07-secondary-trend-retracement-zone-entry-filter|Secondary trend retracement zone entry filter]]
 - [[C050-secondary-trend-retracement-range|Secondary Trend Retracement Range]]
