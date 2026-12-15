@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T12:30:58.055674+00:00",
+  "updated": "2026-12-15T12:30:58.132518+00:00",
   "markets": [
     {
       "label": "Federal Reserve rate cut",
@@ -8,7 +8,7 @@
           "name": "Fed rate cut by...?",
           "yes_pct": 1.2,
           "no_pct": 98.8,
-          "volume": 11800.0
+          "volume": 11900.0
         },
         {
           "name": "Fed rate cut by...?",
@@ -54,8 +54,8 @@
         },
         {
           "name": "US recession by end of 2026?",
-          "yes_pct": 1.4,
-          "no_pct": 98.7,
+          "yes_pct": 1.1,
+          "no_pct": 98.9,
           "volume": 2600000.0
         }
       ],
@@ -65,16 +65,22 @@
       "label": "CPI inflation",
       "markets": [
         {
-          "name": "December Inflation US - Monthly",
-          "yes_pct": 30.5,
-          "no_pct": 69.5,
-          "volume": 1600.0
+          "name": "Brazil Annual Inflation 2026",
+          "yes_pct": 4.5,
+          "no_pct": 95.5,
+          "volume": 68900.0
         },
         {
-          "name": "December Inflation US - Annual",
-          "yes_pct": 2.2,
-          "no_pct": 97.8,
-          "volume": 3500.0
+          "name": "South Korea Annual Inflation 2026",
+          "yes_pct": 57.0,
+          "no_pct": 43.0,
+          "volume": 31000.0
+        },
+        {
+          "name": "Canada Annual Inflation 2026",
+          "yes_pct": 20.5,
+          "no_pct": 79.5,
+          "volume": 25000.0
         },
         {
           "name": "South Africa Annual Inflation 2026",
@@ -83,16 +89,10 @@
           "volume": 6300.0
         },
         {
-          "name": "Core CPI MoM - December 2026",
-          "yes_pct": 5.8,
-          "no_pct": 94.2,
-          "volume": 13.0
-        },
-        {
-          "name": "Brazil Annual Inflation 2026",
-          "yes_pct": 6.0,
-          "no_pct": 94.0,
-          "volume": 67700.0
+          "name": "November Inflation Canada - Annual",
+          "yes_pct": 0.0,
+          "no_pct": 100.0,
+          "volume": 1100.0
         }
       ],
       "count": 5
@@ -101,35 +101,47 @@
       "label": "S&P 500 price",
       "markets": [
         {
-          "name": "Bitcoin vs. Gold vs. S&P 500 in 2026",
-          "yes_pct": 98.0,
-          "no_pct": 2.0,
-          "volume": 255600.0
+          "name": "What will S&P 500 (SPX) hit by end of December?",
+          "yes_pct": 3.4,
+          "no_pct": 96.6,
+          "volume": 24900.0
         },
         {
-          "name": "What will S&P 500 (SPX) hit by end of December?",
-          "yes_pct": 3.2,
-          "no_pct": 96.8,
-          "volume": 24500.0
+          "name": "S&P 500 bear market by...?",
+          "yes_pct": 47.5,
+          "no_pct": 52.5,
+          "volume": 404.0
+        },
+        {
+          "name": "Bitcoin vs. Gold vs. S&P 500 in 2026",
+          "yes_pct": 97.9,
+          "no_pct": 2.1,
+          "volume": 256100.00000000003
         },
         {
           "name": "What will S&P 500 (SPX) close at end of 2026?",
-          "yes_pct": 50.5,
-          "no_pct": 49.5,
-          "volume": 5800.0
+          "yes_pct": 46.0,
+          "no_pct": 54.0,
+          "volume": 6200.0
         },
         {
-          "name": "Which companies added to S&P 500 in Q1 2026?",
-          "yes_pct": 0.0,
-          "no_pct": 100.0,
-          "volume": 356600.0
+          "name": "Which companies added to S&P 500 in Q4 2026?",
+          "yes_pct": 8.6,
+          "no_pct": 91.4,
+          "volume": 3900.0
         }
       ],
-      "count": 4
+      "count": 5
     },
     {
       "label": "Bitcoin price",
       "markets": [
+        {
+          "name": "Bitcoin price on December 15?",
+          "yes_pct": 58.0,
+          "no_pct": 42.0,
+          "volume": 35600.0
+        },
         {
           "name": "Bitcoin Price - July 15, 5PM ET",
           "yes_pct": 0.0,
@@ -143,22 +155,16 @@
           "volume": 146000.0
         },
         {
-          "name": "Bitcoin price on December 13?",
+          "name": "Bitcoin price on December 14?",
           "yes_pct": 0.0,
           "no_pct": 100.0,
-          "volume": 31700.0
+          "volume": 41900.0
         },
         {
-          "name": "Bitcoin price on December 14?",
-          "yes_pct": 17.0,
-          "no_pct": 83.0,
-          "volume": 13600.0
-        },
-        {
-          "name": "Bitcoin price on December 15?",
-          "yes_pct": 24.0,
-          "no_pct": 76.0,
-          "volume": 3900.0
+          "name": "Bitcoin price on December 16?",
+          "yes_pct": 9.3,
+          "no_pct": 90.6,
+          "volume": 5200.0
         }
       ],
       "count": 5
@@ -203,34 +209,34 @@
       "label": "Treasury yield",
       "markets": [
         {
+          "name": "How low will 30-year Treasury yield get before 2027?",
+          "yes_pct": 7.3,
+          "no_pct": 92.7,
+          "volume": 37200.0
+        },
+        {
           "name": "How low will 10-year Treasury yield get before 2027?",
-          "yes_pct": 1.1,
-          "no_pct": 98.9,
+          "yes_pct": 1.4,
+          "no_pct": 98.6,
           "volume": 41800.0
         },
         {
           "name": "How low will 5-year Treasury yield get before 2027?",
-          "yes_pct": 3.5,
-          "no_pct": 96.5,
+          "yes_pct": 3.1,
+          "no_pct": 96.9,
           "volume": 37900.0
-        },
-        {
-          "name": "How high will 10-year Treasury yield go before 2027?",
-          "yes_pct": 100.0,
-          "no_pct": 0.0,
-          "volume": 165800.0
-        },
-        {
-          "name": "How low will 30-year Treasury yield get before 2027?",
-          "yes_pct": 6.1,
-          "no_pct": 93.9,
-          "volume": 37200.0
         },
         {
           "name": "How high will 5-year Treasury yield go before 2027?",
           "yes_pct": 100.0,
           "no_pct": 0.0,
           "volume": 2700.0
+        },
+        {
+          "name": "How high will 2-year Treasury yield go before 2027?",
+          "yes_pct": 1.4,
+          "no_pct": 98.7,
+          "volume": 6900.0
         }
       ],
       "count": 5
