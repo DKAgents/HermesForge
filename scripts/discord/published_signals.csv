@@ -110,3 +110,7 @@ STR-I-adaptive-trend_AKAM_2026-12-08,STR-I-adaptive-trend,AKAM,2026-12-08,2026-1
 STR-I-adaptive-trend_CRWD_2026-12-08,STR-I-adaptive-trend,CRWD,2026-12-08,2026-12-10T06:53:34.883375,stocks
 STR-B-macd-histogram-divergence_MMM_2026-12-09,STR-B-macd-histogram-divergence,MMM,2026-12-09,2026-12-10T06:53:34.883436,stocks
 STR-I-adaptive-trend_PLTR_2026-12-07,STR-I-adaptive-trend,PLTR,2026-12-07,2026-12-14T06:53:45.344826,stocks
+STR-D-sr-role-reversal_CASY_2026-12-08,STR-D-sr-role-reversal,CASY,2026-12-08,2026-12-16T06:50:50.863098,stocks
+STR-D-sr-role-reversal_EIX_2026-12-14,STR-D-sr-role-reversal,EIX,2026-12-14,2026-12-16T06:50:50.863236,stocks
+STR-D-sr-role-reversal_HWM_2026-12-11,STR-D-sr-role-reversal,HWM,2026-12-11,2026-12-16T06:50:50.863313,stocks
+STR-B-macd-histogram-divergence_LMT_2026-12-10,STR-B-macd-histogram-divergence,LMT,2026-12-10,2026-12-16T06:50:50.863399,stocks
