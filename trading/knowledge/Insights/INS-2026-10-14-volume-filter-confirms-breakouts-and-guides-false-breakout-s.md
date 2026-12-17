@@ -30,3 +30,6 @@ Use the volume filter as the primary gate for a breakout entry; if volume does n
 ## Connection Type
 
 **adds_condition** — Actionability score: 3/5
+
+## Related Notes
+- [[INS-2026-12-15-volume-filter-and-confirmation-rules-to-avoid-bull-traps|Volume Filter and Confirmation Rules to Avoid Bull Traps]]

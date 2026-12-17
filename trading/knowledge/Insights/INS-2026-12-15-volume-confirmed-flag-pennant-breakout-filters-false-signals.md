@@ -31,3 +31,6 @@ Do not act on a flag/pennant breakout unless volume expands; if a light-volume b
 ## Connection Type
 
 **creates_filter** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-09-03-volume-confirmed-flag-and-pennant-breakout-filter|Volume-Confirmed Flag and Pennant Breakout Filter]]

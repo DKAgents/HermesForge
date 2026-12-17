@@ -33,4 +33,5 @@ Only act on Keltner Channel breakouts or band touches when ADX is rising; enter 
 **creates_filter** — Actionability score: 4/5
 
 ## Related Notes
+- [[INS-2026-12-16-adx-filter-for-keltner-channel-trend-signals|ADX Filter for Keltner Channel Trend Signals]]
 - [[INS-2026-09-07-adx-filters-keltner-channel-breakouts-by-trend-validity|ADX filters Keltner Channel breakouts by trend validity]]
