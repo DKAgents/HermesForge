@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:30:57.940203+00:00",
+  "updated": "2026-12-18T12:30:58.166311+00:00",
   "markets": [
     {
       "label": "Federal Reserve rate cut",
@@ -48,8 +48,8 @@
         },
         {
           "name": "UK Recession in 2026?",
-          "yes_pct": 0.2,
-          "no_pct": 99.8,
+          "yes_pct": 3.1,
+          "no_pct": 96.9,
           "volume": 16300.0
         },
         {
@@ -65,34 +65,34 @@
       "label": "CPI inflation",
       "markets": [
         {
+          "name": "Mexico Annual Inflation 2026",
+          "yes_pct": 65.5,
+          "no_pct": 34.5,
+          "volume": 46000.0
+        },
+        {
           "name": "China Annual Inflation 2026",
-          "yes_pct": 47.5,
-          "no_pct": 52.5,
-          "volume": 104300.0
+          "yes_pct": 49.5,
+          "no_pct": 50.5,
+          "volume": 107800.0
+        },
+        {
+          "name": "Japan Core CPI YoY in 2026",
+          "yes_pct": 0.1,
+          "no_pct": 99.9,
+          "volume": 7300.0
+        },
+        {
+          "name": "Argentina Monthly Inflation - December",
+          "yes_pct": 35.0,
+          "no_pct": 65.0,
+          "volume": 1800.0
         },
         {
           "name": "U.K. Annual Inflation 2026",
           "yes_pct": 0.4,
-          "no_pct": 99.6,
-          "volume": 30400.0
-        },
-        {
-          "name": "December Inflation US - Annual",
-          "yes_pct": 1.8,
-          "no_pct": 98.2,
-          "volume": 3500.0
-        },
-        {
-          "name": "South Africa Annual Inflation 2026",
-          "yes_pct": 0.2,
-          "no_pct": 99.8,
-          "volume": 6700.0
-        },
-        {
-          "name": "December Inflation US - Monthly",
-          "yes_pct": 35.5,
-          "no_pct": 64.5,
-          "volume": 2000.0
+          "no_pct": 99.7,
+          "volume": 31200.0
         }
       ],
       "count": 5
@@ -125,12 +125,6 @@
           "volume": 99000.0
         },
         {
-          "name": "Bitcoin price on December 17?",
-          "yes_pct": 53.0,
-          "no_pct": 47.0,
-          "volume": 25000.0
-        },
-        {
           "name": "Bitcoin price on February 23?",
           "yes_pct": 100.0,
           "no_pct": 0.0,
@@ -138,15 +132,21 @@
         },
         {
           "name": "Bitcoin price on December 18?",
-          "yes_pct": 38.5,
-          "no_pct": 61.5,
-          "volume": 13600.0
+          "yes_pct": 64.5,
+          "no_pct": 35.5,
+          "volume": 35800.0
         },
         {
-          "name": "Bitcoin price on December 16?",
-          "yes_pct": 0.0,
-          "no_pct": 100.0,
-          "volume": 9600.0
+          "name": "Bitcoin price on December 17?",
+          "yes_pct": 100.0,
+          "no_pct": 0.0,
+          "volume": 44800.0
+        },
+        {
+          "name": "Bitcoin price on December 19?",
+          "yes_pct": 49.0,
+          "no_pct": 51.0,
+          "volume": 13700.0
         }
       ],
       "count": 5
@@ -192,15 +192,9 @@
       "markets": [
         {
           "name": "How low will 10-year Treasury yield get before 2027?",
-          "yes_pct": 0.9,
-          "no_pct": 99.1,
+          "yes_pct": 0.7,
+          "no_pct": 99.3,
           "volume": 41800.0
-        },
-        {
-          "name": "How low will 5-year Treasury yield get before 2027?",
-          "yes_pct": 2.1,
-          "no_pct": 97.9,
-          "volume": 37900.0
         },
         {
           "name": "How high will 30-year Treasury yield go before 2027?",
@@ -209,10 +203,16 @@
           "volume": 12600.0
         },
         {
+          "name": "How high will 5-year Treasury yield go before 2027?",
+          "yes_pct": 100.0,
+          "no_pct": 0.0,
+          "volume": 2700.0
+        },
+        {
           "name": "How low will 30-year Treasury yield get before 2027?",
-          "yes_pct": 5.3,
-          "no_pct": 94.7,
-          "volume": 37200.0
+          "yes_pct": 3.9,
+          "no_pct": 96.2,
+          "volume": 37400.0
         },
         {
           "name": "How high will 10-year Treasury yield go before 2027?",
