@@ -31,3 +31,6 @@ In an uptrend, wait for a pullback to exactly the 50% retracement of the prior a
 ## Connection Type
 
 **confirms_risk_rule** — Actionability score: 5/5
+
+## Related Notes
+- [[C050-secondary-trend-retracement-range|Secondary Trend Retracement Range]]

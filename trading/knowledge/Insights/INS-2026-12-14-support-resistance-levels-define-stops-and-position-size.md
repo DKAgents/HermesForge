@@ -30,3 +30,6 @@ When shorting in a downtrend, set stops just above the old support (now resistan
 ## Connection Type
 
 **confirms_risk_rule** — Actionability score: 4/5
+
+## Related Notes
+- [[C334-resistance-level|Resistance Level]]

@@ -31,3 +31,6 @@ Before acting on a candle reversal pattern, require RSI to be overbought or over
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[C149-rsi-vs-stochastics-volatility-comparison|RSI vs. Stochastics Volatility Comparison]]

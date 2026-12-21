@@ -1,10 +1,133 @@
 [
   {
-    "book": "2026-07",
-    "anchor_index_size": 2,
-    "notes_processed": 2,
-    "notes_linked": 0,
-    "total_links_added": 0,
-    "sample": []
+    "book": "knowledge",
+    "anchor_index_size": 2096,
+    "notes_processed": 2764,
+    "notes_linked": 19,
+    "total_links_added": 27,
+    "sample": [
+      {
+        "note": "INS-2026-12-18-gap-at-broken-support-sets-short-entry-stop-and-size.md",
+        "links": [
+          "C336-support-level"
+        ]
+      },
+      {
+        "note": "INS-2026-12-20-gap-and-support-resistance-stops-dictate-position-size.md",
+        "links": [
+          "INS-2026-09-22-s-r-stop-distance-determines-position-size",
+          "INS-2026-08-19-gap-role-reversal-levels-define-precise-stop-placement"
+        ]
+      },
+      {
+        "note": "INS-2026-12-15-trail-pivot-stops-with-p-f-method.md",
+        "links": [
+          "EN071-pivot-point-buy-signal-rules"
+        ]
+      },
+      {
+        "note": "INS-2026-12-19-pivot-entries-need-p-f-trailing-stops-because-exits-matter.md",
+        "links": [
+          "INS-2026-10-27-exits-matter-more-stop-placement-rules-edge",
+          "RG023-pf-trailing-stop-adjustment",
+          "C245-stop-order",
+          "EN071-pivot-point-buy-signal-rules"
+        ]
+      },
+      {
+        "note": "INS-2026-12-18-dynamic-stops-murphy-s-exits-via-p-f-trailing.md",
+        "links": [
+          "INS-2026-10-27-exits-matter-more-stop-placement-rules-edge",
+          "INS-2026-08-21-pivot-stop-placement-must-satisfy-both-technical-and-rr-crit",
+          "RG023-pf-trailing-stop-adjustment"
+        ]
+      },
+      {
+        "note": "INS-2026-12-20-secondary-trends-enable-oscillator-entries-in-strong-trends.md",
+        "links": [
+          "EN041-oscillator-entry-strategy-in-trending-markets"
+        ]
+      },
+      {
+        "note": "INS-2026-12-14-support-resistance-levels-define-stops-and-position-size.md",
+        "links": [
+          "C334-resistance-level"
+        ]
+      },
+      {
+        "note": "INS-2026-12-15-secondary-trends-provide-entries-for-oscillator-strategy.md",
+        "links": [
+          "EN041-oscillator-entry-strategy-in-trending-markets"
+        ]
+      },
+      {
+        "note": "INS-2026-12-20-50-retracement-confluence-for-pullback-entries.md",
+        "links": [
+          "C050-secondary-trend-retracement-range"
+        ]
+      },
+      {
+        "note": "INS-2026-12-15-50-retracement-ideal-entry-point-confirmed.md",
+        "links": [
+          "C050-secondary-trend-retracement-range"
+        ]
+      },
+      {
+        "note": "INS-2026-12-15-s-r-levels-and-gaps-set-stops-and-position-size.md",
+        "links": [
+          "C334-resistance-level"
+        ]
+      },
+      {
+        "note": "INS-2026-12-14-adx-filter-for-keltner-pullback-entries.md",
+        "links": [
+          "C050-secondary-trend-retracement-range"
+        ]
+      },
+      {
+        "note": "INS-2026-12-17-adx-filters-keltner-signals-retracement-zones-time-entries.md",
+        "links": [
+          "C050-secondary-trend-retracement-range"
+        ]
+      },
+      {
+        "note": "INS-2026-12-17-tighten-stops-on-volume-unconfirmed-flag-breakouts.md",
+        "links": [
+          "INS-2026-11-02-volume-confirmed-flag-breakouts-tighten-stops-on-divergence",
+          "INS-2026-11-29-volume-confirmed-flag-breakout-requires-stop-tightening"
+        ]
+      },
+      {
+        "note": "INS-2026-12-20-adx-regime-filters-keltner-channel-strategy-with-retracement.md",
+        "links": [
+          "C050-secondary-trend-retracement-range"
+        ]
+      },
+      {
+        "note": "INS-2026-12-17-wait-for-zero-line-cross-to-trade-secondary-trend-reversals.md",
+        "links": [
+          "R125-overbought-and-oversold-oscillator-readings"
+        ]
+      },
+      {
+        "note": "INS-2026-12-14-exits-matter-structure-based-stop-placement-turns-entries-in.md",
+        "links": [
+          "C243-market-order",
+          "C245-stop-order"
+        ]
+      },
+      {
+        "note": "INS-2026-12-16-adx-filter-for-keltner-channel-trend-signals.md",
+        "links": [
+          "C050-secondary-trend-retracement-range"
+        ]
+      },
+      {
+        "note": "INS-2026-12-17-rsi-extremes-confirm-candle-reversal-patterns-stochastics-ad.md",
+        "links": [
+          "C149-rsi-vs-stochastics-volatility-comparison"
+        ]
+      }
+    ]
   }
 ]

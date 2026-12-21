@@ -30,3 +30,6 @@ In a downtrend, short rallies into former support (now resistance) or into the l
 ## Connection Type
 
 **confirms_risk_rule** — Actionability score: 4/5
+
+## Related Notes
+- [[C334-resistance-level|Resistance Level]]

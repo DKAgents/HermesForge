@@ -31,3 +31,8 @@ Adopt P&F-based trailing stops (e.g., raise to just below the latest o column in
 ## Connection Type
 
 **confirms_risk_rule** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-10-27-exits-matter-more-stop-placement-rules-edge|Exits matter more: stop placement rules edge]]
+- [[INS-2026-08-21-pivot-stop-placement-must-satisfy-both-technical-and-rr-crit|Pivot Stop Placement Must Satisfy Both Technical and RR Criteria]]
+- [[RG023-pf-trailing-stop-adjustment|P&F Trailing Stop Adjustment]]

@@ -31,3 +31,6 @@ In strong primary trends, do not act on oversold oscillator readings alone; wait
 ## Connection Type
 
 **reveals_sequence** — Actionability score: 4/5
+
+## Related Notes
+- [[R125-overbought-and-oversold-oscillator-readings|Overbought and Oversold Oscillator Readings]]

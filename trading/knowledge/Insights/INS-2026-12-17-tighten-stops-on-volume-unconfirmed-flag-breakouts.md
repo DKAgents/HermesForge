@@ -31,3 +31,7 @@ Do not trust a flag or pennant breakout on light volume; tighten stops immediate
 ## Connection Type
 
 **creates_filter** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-11-02-volume-confirmed-flag-breakouts-tighten-stops-on-divergence|Volume-Confirmed Flag Breakouts: Tighten Stops on Divergence]]
+- [[INS-2026-11-29-volume-confirmed-flag-breakout-requires-stop-tightening|Volume-Confirmed Flag Breakout Requires Stop Tightening]]

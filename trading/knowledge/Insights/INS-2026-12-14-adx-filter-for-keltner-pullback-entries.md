@@ -31,3 +31,6 @@ In a rising ADX regime, enter long when price pulls back to the Keltner lower ba
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[C050-secondary-trend-retracement-range|Secondary Trend Retracement Range]]

@@ -30,3 +30,6 @@ In a downtrend, filter short entries for bounces into a level that is both forme
 ## Connection Type
 
 **creates_filter** — Actionability score: 4/5
+
+## Related Notes
+- [[C336-support-level|Support Level]]
