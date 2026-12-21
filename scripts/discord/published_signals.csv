@@ -118,3 +118,8 @@ STR-D-sr-role-reversal_HWM_2026-12-16,STR-D-sr-role-reversal,HWM,2026-12-16,2026
 STR-D-sr-role-reversal_RTX_2026-12-14,STR-D-sr-role-reversal,RTX,2026-12-14,2026-12-17T06:50:50.612032,stocks
 STR-D-sr-role-reversal_EIX_2026-12-18,STR-D-sr-role-reversal,EIX,2026-12-18,2026-12-18T06:53:55.288906,stocks
 STR-D-sr-role-reversal_GE_2026-12-11,STR-D-sr-role-reversal,GE,2026-12-11,2026-12-18T06:53:55.289095,stocks
+STR-I-adaptive-trend_APP_2026-12-18,STR-I-adaptive-trend,APP,2026-12-18,2026-12-21T06:54:04.666506,stocks
+STR-I-adaptive-trend_AVGO_2026-12-18,STR-I-adaptive-trend,AVGO,2026-12-18,2026-12-21T06:54:04.666651,stocks
+STR-I-adaptive-trend_JBL_2026-12-18,STR-I-adaptive-trend,JBL,2026-12-18,2026-12-21T06:54:04.666718,stocks
+STR-B-macd-histogram-divergence_ARE_2026-12-17,STR-B-macd-histogram-divergence,ARE,2026-12-17,2026-12-21T06:54:04.666785,stocks
+STR-D-sr-role-reversal_EIX_2026-12-21,STR-D-sr-role-reversal,EIX,2026-12-21,2026-12-21T06:54:04.666857,stocks
