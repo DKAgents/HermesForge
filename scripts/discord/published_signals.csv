@@ -123,3 +123,5 @@ STR-I-adaptive-trend_AVGO_2026-12-18,STR-I-adaptive-trend,AVGO,2026-12-18,2026-1
 STR-I-adaptive-trend_JBL_2026-12-18,STR-I-adaptive-trend,JBL,2026-12-18,2026-12-21T06:54:04.666718,stocks
 STR-B-macd-histogram-divergence_ARE_2026-12-17,STR-B-macd-histogram-divergence,ARE,2026-12-17,2026-12-21T06:54:04.666785,stocks
 STR-D-sr-role-reversal_EIX_2026-12-21,STR-D-sr-role-reversal,EIX,2026-12-21,2026-12-21T06:54:04.666857,stocks
+STR-I-adaptive-trend_ANET_2026-12-21,STR-I-adaptive-trend,ANET,2026-12-21,2026-12-22T06:54:03.219020,stocks
+STR-D-sr-role-reversal_EIX_2026-12-22,STR-D-sr-role-reversal,EIX,2026-12-22,2026-12-22T06:54:03.219161,stocks
