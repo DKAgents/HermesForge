@@ -1,6 +1,6 @@
 ---
 type: connection-health
-updated: 2026-12-23T15:35:28Z
+updated: 2026-12-23T23:36:33Z
 tags: [connection-weaver, knowledge-graph, dashboard]
 ---
 
@@ -9,10 +9,10 @@ tags: [connection-weaver, knowledge-graph, dashboard]
 ## Run Summary
 | Metric | Last Run | Total |
 |--------|----------|-------|
-| Notes examined | 5 | 2755 |
+| Notes examined | 5 | 2760 |
 | Connections created | 0 | 373 |
-| Review queue | 936 | 936 |
-| Avg score | 3.0 | — |
+| Review queue | 937 | 937 |
+| Avg score | 2.2 | — |
 
 ## Graph Density Signals
 - Total wikilinks in vault: ~8240
@@ -28,7 +28,7 @@ tags: [connection-weaver, knowledge-graph, dashboard]
 - `reports/campaigns/2026-09-aegis-rebuild` — 9 notes, avg degree 0.0
 - `code/forge-loop` — 44 notes, avg degree 0.0
 
-## Recent Discoveries (last run: 2026-12-23T15:35:28Z)
+## Recent Discoveries (last run: 2026-12-23T23:36:33Z)
 - (no connections created this run)
 
 ## Reflection Notes
