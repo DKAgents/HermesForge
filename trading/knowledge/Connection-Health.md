@@ -1,28 +1,25 @@
 ---
 type: connection-health
-updated: 2026-12-22T23:32:49Z
+updated: 2026-12-23T07:34:39Z
 tags: [connection-weaver, knowledge-graph, dashboard]
-topic: general
-confidence: high
-has_quotes: false
-source: unknown
 ---
+
 # Connection Health Dashboard
 
 ## Run Summary
 | Metric | Last Run | Total |
 |--------|----------|-------|
-| Notes examined | 5 | 2745 |
+| Notes examined | 5 | 2750 |
 | Connections created | 0 | 373 |
 | Review queue | 935 | 935 |
-| Avg score | 1.8 | — |
+| Avg score | 0.8 | — |
 
 ## Graph Density Signals
-- Total wikilinks in vault: ~8205
-- Total notes: 3580
-- Avg degree per note: 2.292
-- Notes with links: 1838 (51.3%)
-- Orphan notes (no links): 1742 (48.7%)
+- Total wikilinks in vault: ~8240
+- Total notes: 3592
+- Avg degree per note: 2.294
+- Notes with links: 1849 (51.5%)
+- Orphan notes (no links): 1743 (48.5%)
 
 ## Weakly Connected Areas
 - `cache` — 11 notes, avg degree 0.0
@@ -31,7 +28,7 @@ source: unknown
 - `reports/campaigns/2026-09-aegis-rebuild` — 9 notes, avg degree 0.0
 - `code/forge-loop` — 44 notes, avg degree 0.0
 
-## Recent Discoveries (last run: 2026-12-22T23:32:49Z)
+## Recent Discoveries (last run: 2026-12-23T07:34:39Z)
 - (no connections created this run)
 
 ## Reflection Notes
