@@ -1,6 +1,6 @@
 ---
 type: connection-health
-updated: 2026-12-25T07:41:48Z
+updated: 2026-12-25T15:42:56Z
 tags: [connection-weaver, knowledge-graph, dashboard]
 ---
 
@@ -9,10 +9,10 @@ tags: [connection-weaver, knowledge-graph, dashboard]
 ## Run Summary
 | Metric | Last Run | Total |
 |--------|----------|-------|
-| Notes examined | 5 | 2780 |
-| Connections created | 1 | 374 |
-| Review queue | 948 | 948 |
-| Avg score | 2.7 | — |
+| Notes examined | 5 | 2785 |
+| Connections created | 0 | 374 |
+| Review queue | 950 | 950 |
+| Avg score | 1.4 | — |
 
 ## Graph Density Signals
 - Total wikilinks in vault: ~8273
@@ -28,8 +28,8 @@ tags: [connection-weaver, knowledge-graph, dashboard]
 - `reports/campaigns/2026-09-aegis-rebuild` — 9 notes, avg degree 0.0
 - `code/forge-loop` — 44 notes, avg degree 0.0
 
-## Recent Discoveries (last run: 2026-12-25T07:41:48Z)
-- **trading/knowledge/Insights/INS-2026-07-26-dual-s-r-confluence-tightens-stop-scales-position-size.md** → **trading/knowledge/Trading-Systems/technical-analysis-financial-markets-murphy/risk-guidelines/RG020-protective-sell-stops-on-point-and-figure-charts.md** (score 4.0): Both notes address protective stop placement but from different technical analysis frameworks (dual S/R confluence vs. point and figure chart structure). Linking them enables cross-referencing alternative stop-setting methods for more robust risk management.
+## Recent Discoveries (last run: 2026-12-25T15:42:56Z)
+- (no connections created this run)
 
 ## Reflection Notes
 - Run 399: Created 1 connections from 5 notes. Avg score: 2.2.
