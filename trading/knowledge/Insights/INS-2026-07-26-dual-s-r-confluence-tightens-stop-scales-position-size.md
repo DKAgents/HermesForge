@@ -36,6 +36,8 @@ In a downtrend, when a bounce rallies into a zone where a prior violated support
 - [[C336-support-level|Support Level]]
 
 ## Related
+- [[RG020-protective-sell-stops-on-point-and-figure-charts]] — For alternative stop placement via point and figure charts
+
 - [[C359-price-forecasting-vs-money-management]] — See C359 for the distinction between price forecasting and money management that underlies this stop placement technique.
 
 - [[RG003-protective-stop-placement-relative-to-round-numbers]] — See RG003 for round number avoidance when placing stops at dual S/R confluence
