@@ -31,3 +31,7 @@ Traders should design their trade plans around stop placement and trailing rules
 ## Connection Type
 
 **confirms_risk_rule** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-11-28-exits-matter-stop-placement-techniques-across-indicators-and|Exits Matter: Stop Placement Techniques Across Indicators and Rules]]
+- [[INS-2026-10-27-exits-matter-more-stop-placement-rules-edge|Exits matter more: stop placement rules edge]]

@@ -30,3 +30,6 @@ In a downtrend, sell into a rally that reaches a prior support level that is als
 ## Connection Type
 
 **confirms_risk_rule** — Actionability score: 4/5
+
+## Related Notes
+- [[C336-support-level|Support Level]]

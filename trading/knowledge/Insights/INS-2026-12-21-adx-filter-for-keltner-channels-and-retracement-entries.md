@@ -31,3 +31,6 @@ Take Keltner Channel signals only when ADX is rising, and consider entries on pu
 ## Connection Type
 
 **creates_filter** — Actionability score: 3/5
+
+## Related Notes
+- [[C050-secondary-trend-retracement-range|Secondary Trend Retracement Range]]

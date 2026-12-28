@@ -31,3 +31,6 @@ Before acting on any previous support/resistance or speedline role-reversal setu
 ## Connection Type
 
 **adds_condition** — Actionability score: 5/5
+
+## Related Notes
+- [[C334-resistance-level|Resistance Level]]

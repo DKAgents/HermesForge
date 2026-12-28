@@ -31,3 +31,6 @@ Trade Keltner Channel breakouts or pullback entries only when ADX is rising; whe
 ## Connection Type
 
 **creates_filter** — Actionability score: 3/5
+
+## Related Notes
+- [[C050-secondary-trend-retracement-range|Secondary Trend Retracement Range]]

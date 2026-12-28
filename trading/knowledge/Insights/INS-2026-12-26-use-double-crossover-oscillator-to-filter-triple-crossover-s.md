@@ -31,3 +31,6 @@ Before acting on a 4/9/18 triple crossover signal, check the corresponding doubl
 ## Connection Type
 
 **creates_filter** — Actionability score: 3/5
+
+## Related Notes
+- [[N042-9-and-18-day-moving-average-combination-for-futures|9 and 18 Day Moving Average Combination for Futures]]

@@ -30,3 +30,7 @@ In a downtrend, mark both prior support levels and gap areas as resistance; shor
 ## Connection Type
 
 **confirms_risk_rule** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-11-05-gap-and-prior-support-levels-determine-stop-distance-and-siz|Gap and Prior Support Levels Determine Stop Distance and Size]]
+- [[C336-support-level|Support Level]]

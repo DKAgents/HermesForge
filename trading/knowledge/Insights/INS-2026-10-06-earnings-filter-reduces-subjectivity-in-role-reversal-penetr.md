@@ -30,3 +30,6 @@ Before entering a role-reversal trade based on support/resistance flip, verify t
 ## Connection Type
 
 **creates_filter** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-12-21-earnings-calendar-filter-for-role-reversal-entry-criteria|Earnings Calendar Filter for Role-Reversal Entry Criteria]]

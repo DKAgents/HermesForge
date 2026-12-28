@@ -30,3 +30,6 @@ Before acting on a support-turned-resistance role-reversal setup, check the earn
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-12-21-earnings-calendar-filter-for-role-reversal-entry-criteria|Earnings Calendar Filter for Role-Reversal Entry Criteria]]

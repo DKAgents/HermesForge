@@ -1,10 +1,134 @@
 [
   {
-    "book": "Trading-Systems",
-    "anchor_index_size": 1121,
-    "notes_processed": 1256,
-    "notes_linked": 0,
-    "total_links_added": 0,
-    "sample": []
+    "book": "knowledge",
+    "anchor_index_size": 2129,
+    "notes_processed": 2823,
+    "notes_linked": 40,
+    "total_links_added": 47,
+    "sample": [
+      {
+        "note": "INS-2026-12-26-combining-role-reversed-support-and-gaps-for-stop-placement.md",
+        "links": [
+          "C336-support-level"
+        ]
+      },
+      {
+        "note": "INS-2026-11-18-earnings-calendar-as-mandatory-filter-for-role-reversal-entr.md",
+        "links": [
+          "INS-2026-12-21-earnings-calendar-filter-for-role-reversal-entry-criteria"
+        ]
+      },
+      {
+        "note": "INS-2026-12-17-add-7-day-earnings-filter-to-role-reversal-trades.md",
+        "links": [
+          "INS-2026-12-21-earnings-calendar-filter-for-role-reversal-entry-criteria"
+        ]
+      },
+      {
+        "note": "INS-2026-12-25-oscillator-extremes-unreliable-in-strong-trends-use-zero-lin.md",
+        "links": [
+          "EN041-oscillator-entry-strategy-in-trending-markets"
+        ]
+      },
+      {
+        "note": "INS-2026-12-26-exits-dominate-stops-and-trailing-rules-complete-entries.md",
+        "links": [
+          "INS-2026-10-27-exits-matter-more-stop-placement-rules-edge"
+        ]
+      },
+      {
+        "note": "INS-2026-12-23-confluence-of-flipped-support-and-gaps-determines-stops.md",
+        "links": [
+          "INS-2026-11-05-gap-and-prior-support-levels-determine-stop-distance-and-siz",
+          "C336-support-level"
+        ]
+      },
+      {
+        "note": "INS-2026-12-24-rsi-stochastics-confirmation-for-reversal-patterns.md",
+        "links": [
+          "N084-bearish-reversal-candle-pattern-library"
+        ]
+      },
+      {
+        "note": "INS-2026-10-18-earnings-filter-for-role-reversal-entries-reduces-subjectivi.md",
+        "links": [
+          "INS-2026-12-21-earnings-calendar-filter-for-role-reversal-entry-criteria"
+        ]
+      },
+      {
+        "note": "INS-2026-11-01-earnings-filter-for-role-reversal-entry-signals.md",
+        "links": [
+          "INS-2026-12-21-earnings-calendar-filter-for-role-reversal-entry-criteria"
+        ]
+      },
+      {
+        "note": "INS-2026-08-11-earnings-filter-resolves-role-reversal-subjectivity-across-m.md",
+        "links": [
+          "INS-2026-12-21-earnings-calendar-filter-for-role-reversal-entry-criteria"
+        ]
+      },
+      {
+        "note": "INS-2026-12-22-gap-at-broken-support-sets-short-entry-and-size.md",
+        "links": [
+          "C336-support-level"
+        ]
+      },
+      {
+        "note": "INS-2026-12-27-convergence-on-50-retracement-for-entry-timing.md",
+        "links": [
+          "N085-fibonacci-percentage-retracements-38-50-62",
+          "C050-secondary-trend-retracement-range"
+        ]
+      },
+      {
+        "note": "INS-2026-12-21-adx-filter-for-keltner-channels-and-retracement-entries.md",
+        "links": [
+          "C050-secondary-trend-retracement-range"
+        ]
+      },
+      {
+        "note": "INS-2026-12-27-oscillator-extremes-confirm-avoiding-counter-trend-trades.md",
+        "links": [
+          "EN041-oscillator-entry-strategy-in-trending-markets"
+        ]
+      },
+      {
+        "note": "INS-2026-11-03-earnings-filter-for-role-reversal-entries.md",
+        "links": [
+          "INS-2026-12-21-earnings-calendar-filter-for-role-reversal-entry-criteria"
+        ]
+      },
+      {
+        "note": "INS-2026-12-23-volume-confirmed-flag-breakouts-dictate-stop-tightening.md",
+        "links": [
+          "INS-2026-11-29-volume-confirmed-flag-breakout-requires-stop-tightening"
+        ]
+      },
+      {
+        "note": "INS-2026-12-25-adx-filters-keltner-channel-reliability.md",
+        "links": [
+          "C050-secondary-trend-retracement-range"
+        ]
+      },
+      {
+        "note": "INS-2026-12-24-volume-confirms-breakaway-gaps-not-exhaustion.md",
+        "links": [
+          "C334-resistance-level"
+        ]
+      },
+      {
+        "note": "INS-2026-12-21-exits-over-entries-concrete-stop-rules-from-p-f-and-pivots.md",
+        "links": [
+          "INS-2026-11-28-exits-matter-stop-placement-techniques-across-indicators-and",
+          "INS-2026-10-27-exits-matter-more-stop-placement-rules-edge"
+        ]
+      },
+      {
+        "note": "INS-2026-12-23-oscillator-entries-in-secondary-trends-adjust-for-trend-stre.md",
+        "links": [
+          "EN041-oscillator-entry-strategy-in-trending-markets"
+        ]
+      }
+    ]
   }
 ]

@@ -31,3 +31,6 @@ Before entering any role-reversal trade from violated support or a broken speedl
 ## Connection Type
 
 **creates_filter** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-12-21-earnings-calendar-filter-for-role-reversal-entry-criteria|Earnings Calendar Filter for Role-Reversal Entry Criteria]]

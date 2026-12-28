@@ -31,3 +31,6 @@ Traders should treat the initial protective stop from EN071 as temporary, then t
 ## Connection Type
 
 **reveals_sequence** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-10-27-exits-matter-more-stop-placement-rules-edge|Exits matter more: stop placement rules edge]]

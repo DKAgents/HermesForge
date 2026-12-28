@@ -30,3 +30,6 @@ In a downtrend, target rallies into zones where prior support (now resistance) c
 ## Connection Type
 
 **confirms_risk_rule** — Actionability score: 4/5
+
+## Related Notes
+- [[C336-support-level|Support Level]]

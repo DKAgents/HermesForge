@@ -30,3 +30,6 @@ In a downtrend, wait for bounces into former support or into the lower end of a 
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[C336-support-level|Support Level]]

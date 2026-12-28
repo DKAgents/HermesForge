@@ -31,3 +31,6 @@ When a gap appears at a support/resistance level, check volume: if volume is hea
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[C334-resistance-level|Resistance Level]]

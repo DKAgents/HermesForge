@@ -31,3 +31,6 @@ Only enter flag/pennant breakouts when volume surges; if a breakout occurs on li
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-11-29-volume-confirmed-flag-breakout-requires-stop-tightening|Volume-Confirmed Flag Breakout Requires Stop Tightening]]

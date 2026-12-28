@@ -31,3 +31,6 @@ In strong uptrends, do not buy solely on oversold readings; instead wait for the
 ## Connection Type
 
 **adds_condition** — Actionability score: 4/5
+
+## Related Notes
+- [[EN041-oscillator-entry-strategy-in-trending-markets|Oscillator Entry Strategy in Trending Markets]]

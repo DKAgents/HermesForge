@@ -31,3 +31,6 @@ In a strong primary uptrend, use a bullish zero-line crossover of the McClellan 
 ## Connection Type
 
 **adds_condition** — Actionability score: 3/5
+
+## Related Notes
+- [[EN041-oscillator-entry-strategy-in-trending-markets|Oscillator Entry Strategy in Trending Markets]]

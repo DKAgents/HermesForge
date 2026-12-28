@@ -31,3 +31,6 @@ Before acting on any Keltner Channel signal, check ADX direction: if rising, tak
 ## Connection Type
 
 **creates_filter** — Actionability score: 4/5
+
+## Related Notes
+- [[C050-secondary-trend-retracement-range|Secondary Trend Retracement Range]]

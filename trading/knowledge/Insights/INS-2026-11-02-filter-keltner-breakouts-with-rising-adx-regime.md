@@ -33,4 +33,5 @@ Use rising ADX as a regime filter before taking Keltner Channel breakout signals
 **creates_filter** — Actionability score: 4/5
 
 ## Related Notes
+- [[INS-2026-12-27-adx-filter-for-keltner-breakout-reliability|ADX Filter for Keltner Breakout Reliability]]
 - [[C050-secondary-trend-retracement-range|Secondary Trend Retracement Range]]

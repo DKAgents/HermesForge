@@ -33,5 +33,6 @@ Do not enter a role-reversal trade at a prior support-turned-resistance level (C
 **adds_condition** — Actionability score: 5/5
 
 ## Related Notes
+- [[INS-2026-12-21-earnings-calendar-filter-for-role-reversal-entry-criteria|Earnings Calendar Filter for Role-Reversal Entry Criteria]]
 - [[C334-resistance-level|Resistance Level]]
 - [[N007-weekly-reversal-pattern|Weekly Reversal Pattern]]

@@ -31,3 +31,6 @@ Traders should filter candle reversal patterns by requiring both RSI and Stochas
 ## Connection Type
 
 **creates_filter** — Actionability score: 4/5
+
+## Related Notes
+- [[C149-rsi-vs-stochastics-volatility-comparison|RSI vs. Stochastics Volatility Comparison]]

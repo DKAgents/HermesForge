@@ -30,3 +30,6 @@ In a downtrend, short bounces into prior support-turned-resistance or gap resist
 ## Connection Type
 
 **reveals_sequence** — Actionability score: 4/5
+
+## Related Notes
+- [[INS-2026-12-21-short-bounces-into-prior-support-using-gap-entry-and-stop|Short Bounces into Prior Support Using Gap Entry and Stop]]
