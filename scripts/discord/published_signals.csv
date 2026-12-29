@@ -126,3 +126,6 @@ STR-D-sr-role-reversal_EIX_2026-12-21,STR-D-sr-role-reversal,EIX,2026-12-21,2026
 STR-I-adaptive-trend_ANET_2026-12-21,STR-I-adaptive-trend,ANET,2026-12-21,2026-12-22T06:54:03.219020,stocks
 STR-D-sr-role-reversal_EIX_2026-12-22,STR-D-sr-role-reversal,EIX,2026-12-22,2026-12-22T06:54:03.219161,stocks
 STR-D-sr-role-reversal_AXON_2026-12-24,STR-D-sr-role-reversal,AXON,2026-12-24,2026-12-25T06:53:10.843764,stocks
+STR-I-adaptive-trend_CEG_2026-12-24,STR-I-adaptive-trend,CEG,2026-12-24,2026-12-29T06:53:09.189700,stocks
+STR-I-adaptive-trend_NTAP_2026-12-28,STR-I-adaptive-trend,NTAP,2026-12-28,2026-12-29T06:53:09.189831,stocks
+STR-I-adaptive-trend_SHOP_2026-12-24,STR-I-adaptive-trend,SHOP,2026-12-24,2026-12-29T06:53:09.189898,stocks
