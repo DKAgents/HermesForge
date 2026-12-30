@@ -2,8 +2,11 @@
 type: connection-health
 updated: 2026-12-29T23:58:54Z
 tags: [connection-weaver, knowledge-graph, dashboard]
+topic: general
+confidence: high
+has_quotes: false
+source: unknown
 ---
-
 # Connection Health Dashboard
 
 ## Run Summary
