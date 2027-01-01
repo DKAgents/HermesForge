@@ -1,11 +1,11 @@
-crosspost_state_bytes: 352
-snapshot_last_ok: 2026-12-30 20:00:20 UTC-07:00
-snapshot_last_rows: 39395
-fear_greed_last_ok: 2026-12-30
-fear_greed_last_value: 10 (Extreme Fear)
+crosspost_state_bytes: 190
+snapshot_last_ok: 2026-12-31 20:00:21 UTC-07:00
+snapshot_last_rows: 39397
+fear_greed_last_ok: 2026-12-31
+fear_greed_last_value: 19 (Extreme Fear)
 restore_drill_last_ok: 2026-12-27 01:00:20 UTC-07:00
 restore_drill_last_rows: 9307
-offbox_last_ok: 2026-12-30 20:00:20 UTC-07:00
+offbox_last_ok: 2026-12-31 20:00:21 UTC-07:00
 weaver_tier_test_last_ok: 2026-09-07 22:45 UTC
 weaver_tier_test_t2_connections: 4
 weaver_tier_test_t3_connections: 4
